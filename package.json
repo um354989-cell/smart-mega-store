@@ -1,0 +1,22 @@
+{
+  "name": "smart-mega-store",
+  "version": "1.0.0",
+  "description": "AI-powered ecommerce store with smart search, wishlist, and scalable product system",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML - no build required'",
+    "preview": "npx serve ."
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "ecommerce",
+    "search",
+    "wishlist"
+  ],
+  "author": "",
+  "license": "MIT"
+}
